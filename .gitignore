@@ -1,0 +1,22 @@
+# Build output
+build/
+build-make/
+out/
+*.exe
+*.o
+*.obj
+*.d
+*.pdb
+*.ilk
+
+# CMake generated
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CMakeUserPresets.json
+
+# Editors / IDEs
+.vs/
+.vscode/
+.idea/
+*.user

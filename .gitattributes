@@ -1,0 +1,5 @@
+# Let Git normalise line endings
+* text=auto
+
+# Makefiles must keep LF line endings
+Makefile text eol=lf
