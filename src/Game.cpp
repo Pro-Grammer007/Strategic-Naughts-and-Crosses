@@ -64,8 +64,7 @@ private:
     }
 
     void showTurn() {
-        board_.setStatus(std::string("Player ") + symbol(turn_) +
-                         "'s turn  (arrows: move, Enter: place, R: restart, ESC: quit)");
+        board_.setStatus(std::string("Player ") + symbol(turn_) + "'s turn  (arrows: move, Enter: place, R: restart, ESC: quit)");
     }
 
     // --- Helpers -----------------------------------------------------------

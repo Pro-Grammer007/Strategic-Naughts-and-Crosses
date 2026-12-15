@@ -20,3 +20,5 @@ CMakeUserPresets.json
 .vscode/
 .idea/
 *.user
+
+codebase_context.md
