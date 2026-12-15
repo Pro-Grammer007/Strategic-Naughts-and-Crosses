@@ -1,4 +1,4 @@
-# UltimateTTT
+# Strategic Naughts and Crosses
 
 Console-based Ultimate Tic Tac Toe for Windows (C++17).
 
