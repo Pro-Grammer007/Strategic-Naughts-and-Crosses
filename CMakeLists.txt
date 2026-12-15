@@ -17,7 +17,7 @@ endif()
 
 add_executable(game
     src/Game.cpp
-    src/Board_TicTacToe.cpp
+    src/Board.cpp
 )
 
 target_include_directories(game PRIVATE src)

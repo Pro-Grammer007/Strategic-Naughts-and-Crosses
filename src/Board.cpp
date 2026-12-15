@@ -1,6 +1,6 @@
-// Board_TicTacToe.cpp : implementation of Board (see Board_TicTacToe.h)
+// Board.cpp : implementation of Board (see Board.h)
 
-#include "Board_TicTacToe.h"
+#include "Board.h"
 
 #include <cstdio>
 

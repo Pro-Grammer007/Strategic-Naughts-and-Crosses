@@ -1,5 +1,5 @@
 // Game.cpp : main program. Handles input and turns.
-// Board_TicTacToe.* handles the 9x9 grid and all drawing.
+// Board.* handles the 9x9 grid and all drawing.
 //
 // Controls: arrow keys = move, Enter = place mark, R = restart, ESC = quit
 //
