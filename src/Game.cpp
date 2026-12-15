@@ -8,7 +8,7 @@
 
 #include <string>
 #include <conio.h>
-#include "Board_TicTacToe.h"
+#include "Board.h"
 
 class Game {
 public:
